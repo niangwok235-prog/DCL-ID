@@ -1,0 +1,402 @@
+
+/* =====================================
+   DREAM CUBE LIMITED STAFF ID
+   RESPONSIVE TRANSPARENT LAYOUT
+===================================== */
+
+:root {
+    --navy: #2e3192;
+    --cyan: #1075bd;
+    --ink: #1c1c1c;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+
+    /* TRANSPARENT PAGE */
+    background: transparent !important;
+
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* =====================================
+   PAGE CONTAINER
+===================================== */
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    margin: 0;
+    padding: 0;
+
+    background: transparent !important;
+}
+
+/* =====================================
+   ID CARD
+===================================== */
+
+.card {
+    position: relative;
+
+    width: 100%;
+    max-width: 420px;
+
+    aspect-ratio: 1080 / 1673;
+
+    container-type: inline-size;
+
+    background: #fff;
+
+    overflow: hidden;
+    isolation: isolate;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+
+    flex-shrink: 0;
+}
+
+/* =====================================
+   CURVED HEADER
+===================================== */
+
+.card::before,
+.card::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+
+    z-index: 0;
+    pointer-events: none;
+}
+
+.card::before {
+    left: -3cqw;
+
+    width: 106cqw;
+    height: 68.5cqw;
+
+    background: var(--cyan);
+
+    border-radius:
+        0 0 50% 50% /
+        0 0 17cqw 17cqw;
+}
+
+.card::after {
+    left: 0;
+
+    width: 100cqw;
+    height: 66cqw;
+
+    background: var(--navy);
+
+    border-radius:
+        0 0 50% 50% /
+        0 0 17cqw 17cqw;
+}
+
+/* =====================================
+   COMPANY HEADER
+===================================== */
+
+.head {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+.head__logo {
+    position: absolute;
+
+    top: 1.5cqw;
+    left: 38.5%;
+
+    width: 23cqw;
+    height: 23cqw;
+
+    object-fit: contain;
+
+    display: block;
+}
+
+.head__title {
+    position: absolute;
+
+    top: 30cqw;
+    left: 0;
+
+    width: 100%;
+
+    font-size: 6.2cqw;
+    font-weight: 700;
+
+    line-height: 1.06;
+    letter-spacing: -.05cqw;
+
+    color: #fff;
+
+    text-align: center;
+}
+
+/* =====================================
+   PROFILE PHOTO
+===================================== */
+
+.photo {
+    position: absolute;
+
+    top: 42cqw;
+    left: 24.6%;
+
+    width: 50.8cqw;
+    height: 50.8cqw;
+
+    border: 1.5cqw solid var(--cyan);
+    border-radius: 50%;
+
+    overflow: hidden;
+
+    background: var(--cyan);
+
+    z-index: 2;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+}
+
+/* =====================================
+   STAFF NAME
+===================================== */
+
+.name {
+    position: absolute;
+
+    top: 99cqw;
+    left: 0;
+
+    width: 100%;
+
+    font-size: 5.9cqw;
+    font-weight: 800;
+
+    line-height: 1.1;
+    letter-spacing: -.08cqw;
+
+    color: var(--ink);
+
+    text-align: center;
+}
+
+/* =====================================
+   JOB POSITION
+===================================== */
+
+.role {
+    position: absolute;
+
+    top: 108.5cqw;
+    left: 0;
+
+    width: 100%;
+
+    font-size: 4.7cqw;
+    font-weight: 500;
+
+    line-height: 1.15;
+
+    color: var(--navy);
+
+    text-align: center;
+}
+
+/* =====================================
+   STAFF ID NUMBER
+===================================== */
+
+.number {
+    position: absolute;
+
+    top: 118.5cqw;
+    left: 0;
+
+    width: 100%;
+
+    font-size: 5.1cqw;
+    font-weight: 800;
+
+    line-height: 1.1;
+
+    color: var(--ink);
+
+    text-align: center;
+}
+
+/* =====================================
+   VALIDITY DATES
+===================================== */
+
+.dates {
+    position: absolute;
+
+    top: 126cqw;
+    left: 0;
+
+    width: 100%;
+
+    font-size: 4.7cqw;
+    font-weight: 500;
+
+    line-height: 1.15;
+
+    color: #222;
+
+    text-align: center;
+}
+
+/* =====================================
+   SIGNATURE
+===================================== */
+
+.signature {
+    position: absolute;
+
+    top: 133.5cqw;
+    left: 32.5%;
+
+    width: 35cqw;
+    height: 10cqw;
+
+    object-fit: contain;
+    object-position: center;
+
+    display: block;
+}
+
+/* =====================================
+   DOT PATTERN
+===================================== */
+
+.dots {
+    position: absolute;
+
+    top: 141cqw;
+    left: 11.5%;
+
+    width: 77cqw;
+    height: 2.4cqw;
+
+    display: block;
+
+    pointer-events: none;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 10cqw;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background: var(--navy);
+
+    color: #fff;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 5cqw;
+    font-weight: 400;
+
+    letter-spacing: 1.15cqw;
+    text-indent: 1.15cqw;
+
+    line-height: 1;
+
+    z-index: 5;
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media screen and (max-width: 420px) {
+
+    .page {
+        width: 100%;
+        min-height: 100vh;
+        background: transparent !important;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 420px;
+    }
+
+}
+
+/* =====================================
+   COMPUTER RESPONSIVENESS
+===================================== */
+
+@media screen and (min-width: 421px) {
+
+    .page {
+        width: 100%;
+        min-height: 100vh;
+        background: transparent !important;
+    }
+
+    .card {
+        width: 420px;
+    }
+
+}
+
+
